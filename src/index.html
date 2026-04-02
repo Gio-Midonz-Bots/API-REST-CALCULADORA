@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIT Calculadora IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="data">
+            <div class="form">
+                <div class="row">
+                    <table id="imcTable"> </table>
+                </div>
+                <div class="row">
+                    <label for="">Altura</label>
+                    <input id="altura" value="0.00" placeholder="0.00">
+                </div>
+                <div class="row">
+                    <label for="">Peso</label>
+                    <input id="peso" value="0.00" placeholder="0.00">
+                </div>
+                <button type="button" class="action">Calcular IMC</button>
+            </div>
+        </div>
+        <div class="data">SEU IMC: &eacute;  <span id="imc"></span></div>
+    </div>
+</body>
+<script lang="text/javascript" src="manipulacao.js"></script>
+</html>
